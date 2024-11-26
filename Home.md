@@ -4,8 +4,8 @@ This Python library provides easy access to the OpenPLZ API.
 
 ## Installation
 
-The **OpenPLZ PHP .NET Client** is available on [NuGet](https://www.nuget.org/packages/OpenPlzApi.Client) and can be installed via .NET CLI:
+The **OpenPLZ PHP Python Client** is available on [Packagist](https://packagist.org/packages/openpotato/openplzapi-client), and installation via [Composer](https://getcomposer.org/) is the recommended way to install:
 
-```
-dotnet add package OpenPlzApi.Client
+``` bash
+composer require openpotato/openplzapi-client
 ```
