@@ -4,7 +4,7 @@ This Python library provides easy access to the OpenPLZ API.
 
 ## Installation
 
-The **OpenPLZ PHP Python Client** is available on [Packagist](https://packagist.org/packages/openpotato/openplzapi-client), and installation via [Composer](https://getcomposer.org/) is the recommended way to install:
+The **OpenPLZ API Python Client** is available on [Packagist](https://packagist.org/packages/openpotato/openplzapi-client), and installation via [Composer](https://getcomposer.org/) is the recommended way to install:
 
 ``` bash
 composer require openpotato/openplzapi-client
